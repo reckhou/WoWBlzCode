@@ -2671,7 +2671,7 @@ C_NamePlateManager.IsNamePlateUnitBehindCamera(unitToken: UnitTokenNamePlate) ->
 C_NamePlateManager.SetNamePlateHitTestInsets(type: NamePlateType, left: uiUnit, right: uiUnit, top: uiUnit, bottom: uiUnit) [HasRestrictions, SecretArguments=NotAllowed] -- Provide values to adjust the hit testing area for nameplates. Positive values will decrease the hit test area, negative values will increase it. Note that all hit testing is clamped to the bounds of the nameplate and can not be moved outside it. @NamePlateManager
 C_NamePlateManager.SetNamePlateSimplified(unitToken: UnitTokenNamePlate, isSimplified: bool) [SecretArguments=AllowedWhenUntainted] -- Set whether the nameplate attached to a unit is considered simplified, which can change the way it's displayed. @NamePlateManager
 C_NameUtil.ReplaceSurnameSeparatorWithLinkSeparator(fullName: cstring) -> result: string [SecretArguments=AllowedWhenUntainted] -- Replaces the character surname separator with a link separator in a full name string. @NameUtil
-C_Navigation.GetDistance() -> distance: number @InGameNavigation
+C_Navigation.GetDistance() -> distance: number [RequiresPlayerPositionAccess] @InGameNavigation
 C_Navigation.GetFrame() -> frame?: ScriptRegion @InGameNavigation
 C_Navigation.GetNearestPartyMemberToken() -> unitToken: cstring [HasRestrictions] @InGameNavigation
 C_Navigation.GetNextWaypointForMap(uiMapID: number) -> x: number, y: number, waypointDescription: string [MayReturnNothing, SecretArguments=AllowedWhenUntainted] @InGameNavigation
