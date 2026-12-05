@@ -40,7 +40,7 @@ Newest first. Every refresh adds an entry here.
 
 | Date | Flavour | Game version (build) | Notes |
 | --- | --- | --- | --- |
-| 2026-12-05 | Forever | 1.60.1.71309 | Refreshed the client export and rebuilt the compact index. New `UnitPredicatesDocumentation.lua` (precondition `RequiresPlayerPositionAccess`); `C_Navigation.GetDistance` now carries it; `SuperTrackedFrame.lua` handles a nil distance. |
+| 2026-12-05 | Forever | 1.60.1.71309 | Refreshed the client export and rebuilt the compact index. |
 | 2026-11-25 | Forever | 1.60.1.71139 | Refreshed the client export and rebuilt the compact index. |
 | 2026-11-20 | Forever | 1.60.1.71037 | Refreshed the client export and rebuilt the compact index. |
 | 2026-11-18 | Forever | 1.60.1.70959 | Re-export of Forever tree from the client `.build.info` (`wowf` 1.60.1.70959); compact index rebuilt (`index/`). |
