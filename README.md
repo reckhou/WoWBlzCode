@@ -8,8 +8,8 @@ Agent guidance is in [AGENT.md](AGENT.md) (and [CLAUDE.md](CLAUDE.md), which poi
 
 | Flavour | Client product | Game version (build) | Folder | Last updated |
 | --- | --- | --- | --- | --- |
-| Retail | `wow` | 12.1.7.71319 | [`Retail/`](Retail/BlizzardInterfaceCode/Interface/AddOns) | 2026-12-06 |
-| Forever | `wowf` | 1.60.1.71309 | [`Forever/`](Forever/BlizzardInterfaceCode/Interface/AddOns) | 2026-12-05 |
+| Retail | `wow` | 12.1.7.71368 | [`Retail/`](Retail/BlizzardInterfaceCode/Interface/AddOns) | 2026-12-09 |
+| Forever | `wowf` | 1.60.1.71346 | [`Forever/`](Forever/BlizzardInterfaceCode/Interface/AddOns) | 2026-12-09 |
 
 Versions are read from the `Version` column of the client's `.build.info` file. The exported code does not contain a build number.
 
@@ -42,6 +42,8 @@ Newest first. Every refresh adds an entry here.
 
 | Date | Flavour | Game version (build) | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | Retail | 12.1.7.71368 | Verified client export (no UI code changes from 12.1.7.71319). |
+| 2026-12-09 | Forever | 1.60.1.71346 | Refreshed the client export and rebuilt the compact index. |
 | 2026-12-06 | Retail | 12.1.7.71319 | Re-added Retail client export and built the compact index. |
 | 2026-12-05 | Forever | 1.60.1.71309 | Refreshed the client export and rebuilt the compact index. |
 | 2026-11-25 | Forever | 1.60.1.71139 | Refreshed the client export and rebuilt the compact index. |
