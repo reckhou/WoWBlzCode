@@ -1,5 +1,7 @@
 # AGENT.md
 
+**Retired (17 Dec 2026).** Blizzard's interface code and the API index now come from wow-ui-source (https://github.com/Gethe/wow-ui-source) through `tools/wow_api_reference.py` in shanes-wow-addon-principles; see its `workflows/develop.md`, "API reference". This repository is archived and no longer refreshed.
+
 Guidance for AI coding agents (Claude Code and others) working in this repository. `CLAUDE.md` points here.
 
 ## Purpose

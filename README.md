@@ -1,5 +1,7 @@
 # WoWBlzCode
 
+**Retired (17 Dec 2026).** Blizzard's interface code and the API index now come from wow-ui-source (https://github.com/Gethe/wow-ui-source) through `tools/wow_api_reference.py` in shanes-wow-addon-principles; see its `workflows/develop.md`, "API reference". This repository is archived and no longer refreshed.
+
 A dump of Blizzard's official World of Warcraft (WoW) user-interface (UI) code, kept as an API reference for addon development. It is a verbatim export from the game client, not original code. Blizzard Entertainment owns the content; this repository only mirrors it for reference.
 
 Agent guidance is in [AGENT.md](AGENT.md) (and [CLAUDE.md](CLAUDE.md), which points to it).
